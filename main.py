@@ -20,6 +20,9 @@ def main() -> int:
     if os.path.abspath(src) != os.path.abspath(dst):
         shutil.copyfile(src, dst)
     size = os.path.getsize(dst)
+    if size > 1_048_576:
+        print(f"entry.png is {size} bytes, over the 1 MiB gate", file=sys.stderr)
+        return 1
     print(f"wrote {dst} ({size} bytes)")
     return 0
 

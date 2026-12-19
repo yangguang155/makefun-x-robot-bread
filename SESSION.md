@@ -19,3 +19,5 @@ Built 2026-12-19 in one agent session plus one blind-judging subagent session.
    (about 410 KiB, under the 1 MiB gate), verified visually.
 6. main.py copies the shipped entry.png to /output/entry.png
    (or $MAKEFUN_OUTPUT_DIR), standard library only.
+
+Editor revision pass: tightened the README notes on the cat's comedic timing; image and main.py logic unchanged.
